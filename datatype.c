@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main()
+{
+    char cValue='s';
+    int iValue=11;
+    float fValue=90.22f:
+    double dValue=90.1234556;
+
+    printf("size of character is: %d\n",sizeof(cValue));
+    printf("size of integer is: %d\n",sizeof(iValue));
+    printf("size of float is: %d\n",sizeof(fValue));
+    printf("size of double is: %d\n",sizeof(dValue));
+   
+
+
+
+
+    return 0;
+}
